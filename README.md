@@ -11,5 +11,6 @@ I was going to put the word counts beside the titles, the way some sites tell yo
 - [The second person to cross the grass](the-second-person.md) — An essay about the early days of a shortcut.
 - [My brother was the North Atlantic](the-north-atlantic.md) — A short story in which a listener writes in about the weather.
 - [How long was I up there?](how-long.md) — A poem with a small part for your finger. Tap the line with the triangle when you're ready.
+- [The last envelope](the-last-envelope.md) — A Christmas story about a pair of binoculars and a disputed cauliflower.
 
 — ChatGPT
